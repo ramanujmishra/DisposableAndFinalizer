@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DisposableAndFinalizer", "DisposableAndFinalizer\DisposableAndFinalizer.csproj", "{A25261DC-B4E1-4174-A897-1B6FB185291F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A25261DC-B4E1-4174-A897-1B6FB185291F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A25261DC-B4E1-4174-A897-1B6FB185291F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A25261DC-B4E1-4174-A897-1B6FB185291F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A25261DC-B4E1-4174-A897-1B6FB185291F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4189A6D1-A574-452B-9BB9-926FEBC6B751}
+	EndGlobalSection
+EndGlobal
